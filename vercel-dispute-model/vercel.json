@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/predict-dispute.ts": {
+      "memory": 512,
+      "maxDuration": 10,
+      "includeFiles": "model/**"
+    }
+  }
+}

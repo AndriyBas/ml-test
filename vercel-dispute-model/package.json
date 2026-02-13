@@ -1,0 +1,19 @@
+{
+  "name": "dispute-prediction-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dispute prediction ML model served via Vercel Functions (ONNX Runtime)",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "vercel build",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "onnxruntime-node": "^1.21.0"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.1.0",
+    "typescript": "^5.7.0",
+    "vercel": "^41.0.0"
+  }
+}
